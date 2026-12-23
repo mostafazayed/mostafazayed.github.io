@@ -102,53 +102,69 @@
 
   <h2>What the app collects</h2>
   <ul>
-    <li><strong>Nothing, until you use a feature that needs it.</strong> You can open
-        Noorania, listen to every lesson and practise your pronunciation without an
-        account and without agreeing to diagnostics.</li>
-    <li><strong>Your name and email address</strong> — only if you choose to sign in with
-        Google or Apple, which exists so your progress can be restored on a new device.
-        Signing in is optional.</li>
-    <li><strong>An account identifier</strong> that the app uses to store your progress
-        against, once you have signed in.</li>
-    <li><strong>Your learning progress</strong> — which items you have listened to and
-        which lesson you are on — so it survives a reinstall or a second device.</li>
-    <li><strong>Your voice, while you hold the record button.</strong> The recording is
+    <li><strong>No account is needed.</strong> You can open Noorania, listen to every lesson
+        and practise your pronunciation without signing in. Some data is still collected
+        automatically; it is listed below.</li>
+    <li><strong>Your name, email address and account picture link</strong> — only if you
+        choose to sign in with Google or Apple, which exists so your progress can be restored
+        on a new device. Signing in is optional.</li>
+    <li><strong>An account identifier</strong>, which the app creates automatically, even if
+        you never sign in. It is anonymous until you do, and your progress is stored against it.</li>
+    <li><strong>Your learning progress</strong> — which lessons and items you have done and
+        which lesson you are on, and on Android your points and streak. It is saved online
+        under that identifier, so that it can come back on a new device once you sign in.</li>
+    <li><strong>Your voice, while you are recording.</strong> The recording is
         scored on your device itself. It is never uploaded: it is not sent to us or to
         anyone else, and it is not stored against your account.</li>
-    <li><strong>Diagnostics and usage events</strong> — only if you say yes to the
-        question the app asks. It is off until you do, and declining changes nothing
-        else about the app.</li>
-    <li><strong>Practice time</strong> — only if you subscribe and turn on “Practice time
-        records” in Settings. It is off until you do. For each day and month it keeps how
-        many seconds you practised, how many attempts were scored, which days you practised,
-        your time zone, your plan and when the record was last updated. It is stored in
-        Google Firebase under your account identifier, or under an anonymous one if you
-        have not signed in. It never includes your voice, what you read or your scores.
-        We use it to understand how much the pronunciation practice is used.</li>
+    <li><strong>Usage events and crash reports</strong> (crash reports on Android) — only if
+        you say yes to the question the app asks. They are off until you do, and declining
+        changes nothing else about the app.</li>
+    <li><strong>Performance measurements</strong> — collected automatically, whether or not
+        you agree to diagnostics: how long the app takes to start, how smoothly its screens
+        draw, how long its network requests take, details of your device, and your IP
+        address, used to tell which country a measurement came from.</li>
+    <li><strong>Messages you send us</strong> from the app’s report screen, with the app
+        version, your platform, your account identifier, and an email address only if you
+        type one.</li>
+    <li><strong>A notification token</strong>, used to deliver the app’s announcements to
+        your device.</li>
+    <li><strong>On Android, a free practice counter</strong> — a hashed form of
+        your device’s identifier and the number of seconds used, so that clearing the app’s
+        data does not reset the free allowance. It carries no name and is not linked to your
+        account.</li>
     <li><strong>Purchases</strong> — whether you hold a subscription or have bought a
-        practice pack, so the app knows what to unlock.</li>
-    <li><strong>An advertising identifier</strong> — only where you allow tracking when
-        iOS asks, and where you accept the ads consent form. Decline either and ads are
-        shown without it.</li>
+        practice pack, checked against the store’s purchase record, so the app knows what to
+        unlock.</li>
+    <li><strong>Advertising data</strong> — the advertising libraries in the app (Google
+        AdMob, and on Android also Unity Ads) collect your device’s advertising identifier and
+        other identifiers, your IP address, from which an approximate location is worked out,
+        how you interact with ads and the app, and crash and performance information. Unity
+        Ads may also collect purchase history. On iOS the advertising identifier is used only
+        if you allow tracking when asked; on Android you can delete or reset it in your
+        device’s settings. Where an ads consent form is shown to you, your answer is applied.</li>
   </ul>
 
   <h2>What the app never collects</h2>
   <ul>
-    <li>Your contacts, photos, location, or health data.</li>
+    <li>Your contacts, your photo library, your precise (GPS) location, or health data. An
+        approximate location may be worked out from your IP address, as described above.</li>
     <li>Your voice recordings. Scoring happens on your device and nothing is uploaded.</li>
-    <li>Any recording made when you are not holding the record button.</li>
-    <li>Payment card details. Apple handles payment; we never see your card.</li>
+    <li>Any recording you have not started.</li>
+    <li>Payment card details. Apple or Google handles payment; we never see your card.</li>
   </ul>
 
   <h2>Who else receives data</h2>
   <p>The app uses these services, each under its own privacy policy:</p>
   <ul>
-    <li><strong>Google Firebase</strong> — sign-in, progress storage, practice-time records (if you turn them on), notifications,
-        remote settings, and (with your consent) analytics.</li>
-    <li><strong>Google AdMob</strong> — advertising.</li>
-    <li><strong>RevenueCat</strong> — subscription and purchase status.</li>
+    <li><strong>Google Firebase</strong> — sign-in, progress storage, practice-time records
+        (if you turn them on), the messages you send us, notifications, remote settings,
+        performance measurements, and, with your consent, analytics and crash reports.</li>
+    <li><strong>Google AdMob</strong>, and on Android <strong>Unity Ads</strong> — advertising.</li>
+    <li><strong>RevenueCat</strong> — subscription and purchase status on iOS.</li>
+    <li><strong>Apple and Google</strong> — signing in and payment.</li>
   </ul>
-  <p>Data is not sold, and it is not shared with anyone else.</p>
+  <p>Data is not sold. The advertising companies may use what they collect, and share it with
+  advertisers, under their own privacy policies. Otherwise it is not shared with anyone else.</p>
 
   <h2>Children</h2>
   <p>Noorania is not directed at children under 13, and we do not knowingly collect
@@ -162,18 +178,24 @@
   new records but does not erase earlier ones. Records made without signing in carry no name or
   email; signing in for the first time links them to your new account, so that deleting the
   account deletes them.</p>
-  <p>To delete your account and everything stored against it, write to
-  <a href="mailto:mostafa@noorania.org">mostafa@noorania.org</a> from the email
-  address you signed in with. Deletion is permanent and covers your progress, your
-  account record, and any diagnostics tied to it.</p>
+  <p>If you have signed in, you can delete your account inside the app (the Me tab, “Delete
+  account”), or write to
+  <a href="mailto:mostafa@noorania.org">mostafa@noorania.org</a> from the email address you
+  signed in with. Deletion is permanent and covers your progress, your account record, your
+  practice-time records and the messages you sent us. We keep a hashed record of purchases,
+  and of any school code you redeemed, with your identity removed, so that neither can be
+  used twice. The free
+  practice counter kept for your Android device is not linked to your account and is not removed.</p>
 
   <h2>Your choices, inside the app</h2>
   <ul>
-    <li>Diagnostics can be refused when first asked.</li>
+    <li>Usage events and crash reports can be refused when first asked and, in the latest
+        versions, changed later in Settings.</li>
     <li>Practice-time records stay off until you turn them on in Settings, and you can turn
         them off there at any time.</li>
-    <li>Ad personalisation can be changed from your device’s tracking settings.</li>
-    <li>Signing out stops any further progress being synced.</li>
+    <li>Ad personalisation can be changed from your device’s tracking or advertising ID
+        settings, and from the ad privacy options in Settings where they are offered.</li>
+    <li>Signing out stops further progress being saved to your account.</li>
   </ul>
 
   <h2>Changes</h2>
@@ -196,46 +218,62 @@
 
   <h2>ما الذي يجمعه التطبيق</h2>
   <ul>
-    <li><strong>لا شيء، حتى تستخدم ميزة تحتاجه.</strong> يمكنك فتح نورانية والاستماع
-        إلى كل الدروس والتدرّب على نطقك دون حساب ودون الموافقة على التشخيصات.</li>
-    <li><strong>اسمك وبريدك الإلكتروني</strong> — فقط إن اخترت تسجيل الدخول بجوجل أو
-        آبل، وهو موجود ليتيح استعادة تقدّمك على جهاز جديد. تسجيل الدخول اختياري.</li>
-    <li><strong>معرّف حساب</strong> يستخدمه التطبيق لحفظ تقدّمك بعد تسجيل الدخول.</li>
-    <li><strong>تقدّمك في التعلّم</strong> — ما استمعت إليه وأي درس أنت فيه — كي يبقى
-        بعد إعادة التثبيت أو على جهاز ثانٍ.</li>
-    <li><strong>صوتك أثناء ضغطك على زر التسجيل.</strong> يُقيَّم التسجيل على جهازك نفسه.
+    <li><strong>لا تحتاج إلى حساب.</strong> يمكنك فتح نورانية والاستماع إلى كل الدروس
+        والتدرّب على نطقك دون تسجيل دخول. وتُجمع مع ذلك بعض البيانات تلقائيًا، وهي مذكورة
+        أدناه.</li>
+    <li><strong>اسمك وبريدك الإلكتروني ورابط صورة حسابك</strong> — فقط إن اخترت تسجيل
+        الدخول بجوجل أو آبل، وهو موجود ليتيح استعادة تقدّمك على جهاز جديد. تسجيل الدخول
+        اختياري.</li>
+    <li><strong>معرّف حساب</strong> ينشئه التطبيق تلقائيًا ولو لم تسجّل الدخول، ويظل
+        مجهولًا حتى تسجّل، ويُحفظ تقدّمك تحته.</li>
+    <li><strong>تقدّمك في التعلّم</strong> — ما أتممته من دروس وعناصر، ودرسك الحالي، وعلى
+        أندرويد نقاطك وتتابع أيامك. يُحفظ على الإنترنت تحت ذلك المعرّف، لتستعيده على جهاز
+        جديد بعد تسجيل الدخول.</li>
+    <li><strong>صوتك أثناء التسجيل.</strong> يُقيَّم التسجيل على جهازك نفسه.
         لا يُرفع أبدًا: لا يُرسل إلينا ولا إلى أي جهة أخرى، ولا يُخزَّن مع حسابك.</li>
-    <li><strong>بيانات التشخيص والاستخدام</strong> — فقط إن وافقت على السؤال الذي
-        يعرضه التطبيق. وهي معطّلة حتى توافق، ورفضها لا يغيّر شيئًا آخر.</li>
-    <li><strong>وقت التدريب</strong> — فقط إن كنت مشتركًا وفعّلت «سجلّ وقت التدريب» من
-        الإعدادات، وهو معطّل حتى تفعّله. يحفظ لكل يوم ولكل شهر مدة تدريبك بالثواني، وعدد
-        المحاولات التي قُيِّمت، وأيام التدريب، ومنطقتك الزمنية، ونوع اشتراكك، ووقت آخر تحديث
-        للسجلّ. ويُحفظ في Google Firebase تحت معرّف حسابك، أو تحت معرّف مجهول إن لم تسجّل
-        الدخول. ولا يشمل أبدًا صوتك ولا ما قرأته ولا درجاتك. ونستخدمه لنعرف مقدار
-        استخدام التدريب على النطق.</li>
-    <li><strong>المشتريات</strong> — هل لديك اشتراك أو باقة تدريب، ليعرف التطبيق ما
-        يفتحه لك.</li>
-    <li><strong>معرّف الإعلانات</strong> — فقط إن سمحت بالتتبّع حين يسألك النظام
-        ووافقت على نموذج الإعلانات. وإن رفضت أيًّا منهما تُعرض الإعلانات بدونه.</li>
+    <li><strong>أحداث الاستخدام وتقارير الأعطال</strong> (تقارير الأعطال على أندرويد) —
+        فقط إن وافقت على السؤال الذي يعرضه التطبيق. وهي معطّلة حتى توافق، ورفضها لا يغيّر
+        شيئًا آخر.</li>
+    <li><strong>قياسات الأداء</strong> — تُجمع تلقائيًا سواء وافقت على التشخيصات أم لا:
+        مدة فتح التطبيق، وسلاسة شاشاته، ومدة طلباته عبر الشبكة، وبيانات عن جهازك، وعنوان IP
+        لمعرفة البلد الذي جاء منه القياس.</li>
+    <li><strong>الرسائل التي ترسلها إلينا</strong> من شاشة الإبلاغ في التطبيق، مع إصدار
+        التطبيق ونوع نظامك ومعرّف حسابك، وبريدك فقط إن كتبته.</li>
+    <li><strong>رمز الإشعارات</strong> — يُستخدم لإيصال إعلانات التطبيق إلى جهازك.</li>
+    <li><strong>على أندرويد: عدّاد التدريب المجاني</strong> — بصمة رقمية (hash)
+        لمعرّف جهازك وعدد الثواني المستخدمة، كي لا يعيد مسحُ بيانات التطبيق الحصّة
+        المجانية. لا يحمل اسمًا ولا يرتبط بحسابك.</li>
+    <li><strong>المشتريات</strong> — هل لديك اشتراك أو باقة تدريب، مع التحقق من سجلّ الشراء
+        في المتجر، ليعرف التطبيق ما يفتحه لك.</li>
+    <li><strong>بيانات الإعلانات</strong> — تجمع مكتبات الإعلانات في التطبيق (Google AdMob،
+        وعلى أندرويد أيضًا Unity Ads) معرّف الإعلانات ومعرّفات أخرى لجهازك، وعنوان IP الذي
+        يُستنتج منه موقع تقريبي، وتفاعلك مع الإعلانات والتطبيق، ومعلومات الأعطال والأداء.
+        وقد تجمع Unity Ads سجلّ المشتريات أيضًا. على iOS لا يُستخدم معرّف الإعلانات إلا إن
+        سمحت بالتتبّع حين تُسأل، وعلى أندرويد يمكنك حذفه أو إعادة ضبطه من إعدادات جهازك.
+        وحيث يُعرض عليك نموذج موافقة على الإعلانات يُعمل بإجابتك.</li>
   </ul>
 
   <h2>ما لا يجمعه التطبيق أبدًا</h2>
   <ul>
-    <li>جهات اتصالك أو صورك أو موقعك أو بياناتك الصحية.</li>
+    <li>جهات اتصالك، أو مكتبة صورك، أو موقعك الدقيق (GPS)، أو بياناتك الصحية. وقد يُستنتج
+        موقع تقريبي من عنوان IP كما ذُكر أعلاه.</li>
     <li>تسجيلاتك الصوتية. التقييم يتم على جهازك ولا يُرفع شيء.</li>
-    <li>أي تسجيل يتم وأنت غير ضاغط على زر التسجيل.</li>
-    <li>بيانات بطاقتك. آبل تتولّى الدفع، ولا نرى بطاقتك إطلاقًا.</li>
+    <li>أي تسجيل لم تبدأه أنت.</li>
+    <li>بيانات بطاقتك. تتولّى آبل أو جوجل الدفع، ولا نرى بطاقتك إطلاقًا.</li>
   </ul>
 
   <h2>من يتلقّى البيانات أيضًا</h2>
   <p>يستخدم التطبيق هذه الخدمات، ولكلٍّ منها سياسة خصوصية خاصة بها:</p>
   <ul>
-    <li><strong>Google Firebase</strong> — تسجيل الدخول، وحفظ التقدّم، وسجلّ وقت التدريب (إن فعّلته)، والإشعارات،
-        والإعدادات البعيدة، والتحليلات (بموافقتك).</li>
-    <li><strong>Google AdMob</strong> — الإعلانات.</li>
-    <li><strong>RevenueCat</strong> — حالة الاشتراك والمشتريات.</li>
+    <li><strong>Google Firebase</strong> — تسجيل الدخول، وحفظ التقدّم، وسجلّ وقت التدريب
+        (إن فعّلته)، والرسائل التي ترسلها إلينا، والإشعارات، والإعدادات البعيدة، وقياسات
+        الأداء، والتحليلات وتقارير الأعطال (بموافقتك).</li>
+    <li><strong>Google AdMob</strong>، وعلى أندرويد <strong>Unity Ads</strong> — الإعلانات.</li>
+    <li><strong>RevenueCat</strong> — حالة الاشتراك والمشتريات على iOS.</li>
+    <li><strong>آبل وجوجل</strong> — تسجيل الدخول والدفع.</li>
   </ul>
-  <p>لا تُباع البيانات، ولا تُشارَك مع أي جهة أخرى.</p>
+  <p>لا تُباع البيانات. وقد تستخدم شركات الإعلانات ما تجمعه وتشاركه مع المعلنين وفق سياسات
+  الخصوصية الخاصة بها. وفيما عدا ذلك لا تُشارَك مع أي جهة أخرى.</p>
 
   <h2>الأطفال</h2>
   <p>نورانية ليس موجّهًا للأطفال دون سن الثالثة عشرة، ولا نجمع عن قصد معلومات شخصية
@@ -247,16 +285,22 @@
   <p>وتبقى سجلّات وقت التدريب حتى يُحذف حسابك. إيقاف المفتاح يمنع تسجيل الجديد ولا يمحو السابق.
   وما سُجّل دون تسجيل دخول لا يحمل اسمًا ولا بريدًا، وتسجيلك الدخول لأول مرة يربطه بحسابك
   الجديد، فيُحذف مع الحساب.</p>
-  <p>لحذف حسابك وكل ما هو محفوظ معه، اكتب إلى
+  <p>إن كنت قد سجّلت الدخول فيمكنك حذف حسابك من داخل التطبيق (تبويب «أنا» ← «حذف
+  الحساب»)، أو اكتب إلى
   <a href="mailto:mostafa@noorania.org" dir="ltr">mostafa@noorania.org</a> من البريد نفسه
-  الذي سجّلت به. الحذف نهائي ويشمل تقدّمك وسجلّ حسابك وأي تشخيصات مرتبطة به.</p>
+  الذي سجّلت به. الحذف نهائي ويشمل تقدّمك وسجلّ حسابك وسجلّات وقت التدريب والرسائل التي
+  أرسلتها إلينا. ونحتفظ ببصمة رقمية للمشتريات، ولأي رمز مدرسة استخدمته، بعد
+  إزالة هويتك منها، كي لا يُستخدم أيٌّ منهما مرتين. أما عدّاد التدريب المجاني المحفوظ لجهاز أندرويد فلا يرتبط
+  بحسابك ولا يُحذف.</p>
 
   <h2>خياراتك داخل التطبيق</h2>
   <ul>
-    <li>يمكن رفض التشخيصات عند أول سؤال.</li>
+    <li>يمكن رفض أحداث الاستخدام وتقارير الأعطال عند أول سؤال، وفي أحدث الإصدارات يمكن
+        تغيير اختيارك لاحقًا من الإعدادات.</li>
     <li>سجلّ وقت التدريب معطّل حتى تفعّله من الإعدادات، ويمكنك إيقافه هناك في أي وقت.</li>
-    <li>يمكن تغيير تخصيص الإعلانات من إعدادات التتبّع في جهازك.</li>
-    <li>تسجيل الخروج يوقف مزامنة أي تقدّم جديد.</li>
+    <li>يمكن تغيير تخصيص الإعلانات من إعدادات التتبّع أو معرّف الإعلانات في جهازك، ومن
+        خيارات خصوصية الإعلانات في الإعدادات حيث تتوفّر.</li>
+    <li>تسجيل الخروج يوقف حفظ أي تقدّم جديد في حسابك.</li>
   </ul>
 
   <h2>التغييرات</h2>
